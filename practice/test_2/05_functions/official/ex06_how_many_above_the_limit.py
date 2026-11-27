@@ -7,6 +7,11 @@ The output to produce:
 >>> 3
 """
 
-# your def here
+def count_above(numbers, limit):
+    count = 0
+    for number in numbers:
+        if number > limit:
+            count += 1
+    return count
 
 print(count_above([12, 7, 15, 10, 18], 10))

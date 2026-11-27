@@ -8,7 +8,12 @@ The output to produce:
 >>> [[1, 2], [3, 4]] [[10, 20], [30, 40]]
 """
 
-# your def here
+def scale(A, factor):
+    B = []
+    for i in A:
+        value = i * factor
+        B.append(value)
+    return B
 
 A = [[1, 2], [3, 4]]
 B = scale(A, factor=10)

@@ -24,6 +24,7 @@ The professor's runnable examples for Weeks 8-12 are stored in [`code`](code/).
 
 ## Coding Test 1
 
+- [VS Code-ready class exercise bank, with priority and difficulty labels](../practice/class_exercises/README.md)
 - [Official example test](tests/example-coding-test-1.pdf)
 - [Course guide](course-guide.pdf)
 - [Week 7 lecture slides](lectures/lecture-07-lists-and-for-loops.pdf)
