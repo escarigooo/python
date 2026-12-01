@@ -16,11 +16,19 @@ without accidentally seeing their solutions.
 | 10 | List comprehensions | [Exercises](handouts/week-10-list-comprehensions.pdf) | [Solutions](answers/week-10-list-comprehensions.pdf) / [Official code](../practice/test_2/03_list_comprehensions/answers/) |
 | 11 | Matrices | [Exercises](handouts/week-11-matrices.pdf) | [Solutions](answers/week-11-matrices.pdf) / [Official code](../practice/test_2/04_matrices/answers/) |
 | 12 | Lists and introduction to functions | [Handout](handouts/week-12-lists-and-functions.pdf) / [Lecture](lectures/lecture-12-functions.pdf) | [Answer key](../practice/test_2/05_functions/answers.md) |
+| 13 | Functions and scope | [Handout](handouts/week-13-functions.pdf) / [Lecture](lectures/lecture-13-functions.pdf) / [Study notes](study-guides/week-13-functions-scope-study-notes.pdf) | [Week 13 practice files](../practice/test_2/12_week_13/README.md) |
+
+## Additional Test 2 practice sheets
+
+- [Extra nested lists and matrices exercises](handouts/extra-nested-lists-and-matrices.pdf)
+- [Compensation class exercises](handouts/compensation-class.pdf)
+- [Week 13 code examples](code/week-13/)
+- [Complete Test 2 task checklist](../practice/test_2/TODO.md)
 
 Lecture slides are stored in [`lectures`](lectures/), and the larger exercise book is
 stored in [`books`](books/).
 
-The professor's runnable examples for Weeks 8-12 are stored in [`code`](code/).
+The professor's runnable examples for Weeks 8-13 are stored in [`code`](code/).
 
 ## Coding Test 1
 
@@ -42,8 +50,12 @@ The actual test and official marking solution are also available:
 - [Week 10 lecture](lectures/lecture-10-list-comprehensions.pdf)
 - [Week 11 lecture](lectures/lecture-11-matrices.pdf)
 - [Week 12 lecture](lectures/lecture-12-functions.pdf)
+- [Week 13 lecture](lectures/lecture-13-functions.pdf)
 - [Week 12 practical handout: lists and introduction to functions](handouts/week-12-lists-and-functions.pdf)
+- [Week 13 practical handout: functions](handouts/week-13-functions.pdf)
+- [Week 13 study notes](study-guides/week-13-functions-scope-study-notes.pdf)
 - [Complete current preparation workspace](../practice/test_2/README.md)
+- [Full Test 2 exercise checklist](../practice/test_2/TODO.md)
 - [30-minute diagnostic test for Weeks 8-12](../practice/test_2/10_timed_diagnostic/README.md)
 
 The new archive's `Coding Test II` PDF is a room-assignment roster, not an exam

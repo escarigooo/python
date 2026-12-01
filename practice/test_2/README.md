@@ -10,8 +10,10 @@ Weeks 8-13:
 5. functions: definition, call, and `return`;
 6. functions: parameters and scope.
 
-The supplied archive currently reaches Week 12. This workspace contains everything
-released through that point and reserves the remaining path for Week 13.
+The latest course archive adds Week 13 exercises, a Week 13 function handout and
+study notes, an extra matrices sheet, and a compensation-class sheet. All are now
+included in this workspace. See the [complete Test 2 checklist](TODO.md) for every
+exercise and the order to tackle them.
 
 ## Study order
 
@@ -22,12 +24,13 @@ released through that point and reserves the remaining path for Week 13.
 | 3 | `03_list_comprehensions` | Translate loops into comprehensions and back |
 | 4 | `04_matrices` | Copy matrices safely, build grids, and use conditional expressions |
 | 5 | `05_functions` | Define and call functions with parameters and `return` |
-| 6 | `06_complex_practice` | Combine the topics in complete programs |
-| 7 | `07_debugging` | Find and explain exam-style faults |
-| 8 | `08_mock_test` | Work on paper under a timer |
-| 9 | `09_real_projects` | Play, trace, and rebuild complete terminal games |
-| 10 | `10_timed_diagnostic` | Check the released Weeks 8-12 topics in 30 minutes |
-| 11 | `11_write_it_yourself` | Practise writing Python syntax from memory, one file at a time |
+| 6 | `12_week_13` | Practise function scope, composition, and the new Week 13 handout |
+| 7 | `06_complex_practice` | Combine the topics in complete programs |
+| 8 | `07_debugging` | Find and explain exam-style faults |
+| 9 | `11_write_it_yourself` | Practise writing Python syntax from memory, one file at a time |
+| 10 | `10_timed_diagnostic` | Check Weeks 8-12 in 30 minutes |
+| 11 | `08_mock_test` | Work on paper under a timer |
+| 12 | `09_real_projects` | Rebuild terminal games as optional extra practice |
 
 For a focused review of the toughest practical class problems (with full line-by-line
 solved walkthroughs), see [`HARDEST_PRACTICAL_REVIEW.md`](HARDEST_PRACTICAL_REVIEW.md).
@@ -48,9 +51,9 @@ Each stage keeps its own `answers/` folder (or `answers.md`) right next to the
 exercises. Do not open the answers until two honest attempts have failed. A correct
 program is not mastered until you can reproduce it without notes and explain every line.
 
-## Current 20/20 checkpoint
+## Test 2 readiness checkpoint
 
-Before Week 13 arrives, you should be able to do all of the following from memory:
+Before test day, you should be able to do all of the following from memory:
 
 - initialise, test, and update a `while` loop;
 - prove why a loop stops and recognise an infinite loop;
@@ -65,9 +68,10 @@ Before Week 13 arrives, you should be able to do all of the following from memor
 - explain list aliasing (`b = a`), in-place mutation (`b += [x]`), and rebinding (`b = b + [x]`, `b = a[:]`);
 - define and call functions with positional and keyword arguments;
 - distinguish `return` from `print` (and know when a function returns `None`);
-- trace local parameter reassignments versus mutations of passed lists or matrices.
+- trace local parameter reassignments versus mutations of passed lists or matrices;
+- call one function from another and return lists or matrix results;
+- explain local and global scope, and why a parameter assignment does not rebind the caller's name.
 
-The latest archive adds the Week 12 lists-and-functions practical handout. Open the
-[30-minute diagnostic](10_timed_diagnostic/README.md) after reviewing the Week 12
-handout and function exercises. It checks only material released through Week 12;
-use the mock test again after Week 13 material is added.
+The [30-minute diagnostic](10_timed_diagnostic/README.md) checks Weeks 8-12; it does
+not include Week 13. After it, work through the Week 13 ZIP and handout before taking
+the [full mock test](08_mock_test/mock_test.md). Track every item in [TODO.md](TODO.md).

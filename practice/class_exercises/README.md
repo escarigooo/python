@@ -1,9 +1,10 @@
 # Professor class exercises in VS Code
 
 This is the single VS Code folder for the professor's practical handouts from
-Weeks 2-12. Every handout exercise has its own unsolved `.py` starter file: open
-the file, write below `# TODO`, and run it in VS Code. The source week and exercise
-number appear in both the filename and prompt. There are 93 exercises in total.
+Weeks 2-13, plus the new matrix supplement and compensation-class tasks. Every
+exercise has its own `.py` file: open it, write below `# TODO`, and run it in VS
+Code. The source and exercise number appear in both the filename and prompt.
+There are 120 Python exercise files here.
 
 ## Reading the filename
 
@@ -17,6 +18,8 @@ Example: `P5_D3_W06_E08_attendance.py`
   concepts; `D5` is comparable to the hardest professor practicals. Difficulty is
   separate from priority: an easy exercise can still be valuable.
 - `W06_E08` means Week 6, Exercise 8 in the original handout.
+- `XM_E01` means Exercise 1 in the extra matrices sheet; `CC_E01` means
+  Compensation Class Exercise 1.
 
 The `D5` reference is the hardest integrated professor practice listed in
 [`HARDEST_PRACTICAL_REVIEW.md`](../test_2/HARDEST_PRACTICAL_REVIEW.md), especially
@@ -32,15 +35,17 @@ Week 11 Exercise 4 (matrix addition) and Week 12's `flip` recap.
 - [`06_list_comprehensions/`](06_list_comprehensions/) - Week 10
 - [`07_matrices/`](07_matrices/) - Week 11
 - [`08_functions/`](08_functions/) - Week 12
+- [`09_functions_and_scope/`](09_functions_and_scope/) - Week 13
+- [`10_matrix_supplement/`](10_matrix_supplement/) - extra nested-list and matrix sheet
+- [`11_compensation_class/`](11_compensation_class/) - compensation-class exercises
 
 To find a particular task in VS Code, press **Ctrl+P** and type its week and
 exercise number. For example, **W12_E07** opens [Week 12 Exercise 7](08_functions/P5_D2_W12_E07_power_function.py),
-the function that returns `a` raised to the power of `b`. Week 12 Exercise 5 is
-[the `my_printer` prompt](08_functions/P4_D1_W12_E05_print_a_string.py).
+the function that returns `a` raised to the power of `b`.
 
-The separate [`test_2/`](../test_2/README.md) area has extra mock-test and
-exam-style practice; the individual professor handout exercises are all in this
-folder.
+The separate [`test_2/`](../test_2/README.md) area has extra exam-style practice,
+including the new Week 13 exercise ZIP. Its complete checkable task list is
+[`test_2/TODO.md`](../test_2/TODO.md).
 
 ## Suggested order
 

@@ -9,5 +9,8 @@ Expected output:
 7
 9
 """
-
-# TODO: Write the while loop.
+i = 1
+while i < 10:
+    if i % 2 != 0:
+        print(i)
+    i += 1
