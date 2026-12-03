@@ -11,6 +11,8 @@ Each program combines multiple ideas and should be solved on paper first.
 | 4 | `split()`, conversion, filtered comprehensions |
 | 5 | double comprehensions and filtering |
 | 6 | validation, matrices, comprehensions, reports |
+| P5/D5 capstone | input validation, strings, loops, matrices, comprehensions, functions, reports |
 
-Answers are right here in [`answers.md`](answers.md). For external practice after
-finishing, see [`../LEETCODE_MAP.md`](../LEETCODE_MAP.md).
+The answer key covers exercises 1-6 in [`answers.md`](answers.md). The P5/D5
+capstone is intentionally unsolved so you can use it as a full-course challenge.
+For external practice after finishing, see [`../LEETCODE_MAP.md`](../LEETCODE_MAP.md).

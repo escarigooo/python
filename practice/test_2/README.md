@@ -32,6 +32,9 @@ exercise and the order to tackle them.
 | 11 | `08_mock_test` | Work on paper under a timer |
 | 12 | `09_real_projects` | Rebuild terminal games as optional extra practice |
 
+For a harder, timed exam-style set covering trace, fix, fill-in, and complete
+program questions, open the [hard exam-style drills](13_hard_exam_drills/README.md).
+
 For a focused review of the toughest practical class problems (with full line-by-line
 solved walkthroughs), see [`HARDEST_PRACTICAL_REVIEW.md`](HARDEST_PRACTICAL_REVIEW.md).
 To test yourself on real external problems after finishing a stage, see

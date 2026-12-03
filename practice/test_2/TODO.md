@@ -17,14 +17,14 @@ short, start with P5 tasks and the timed mock before optional projects.
 - [X] [Exercise 01: Odd Numbers (P4/D2)](../class_exercises/04_while_and_break/P4_D2_W08_E01_odd_numbers.py)
 - [X] [Exercise 02: Multiplication Table Of Two (P3/D2)](../class_exercises/04_while_and_break/P3_D2_W08_E02_multiplication_table_of_two.py)
 - [X] [Exercise 03: Guess The Number (P4/D2)](../class_exercises/04_while_and_break/P4_D2_W08_E03_guess_the_number.py)
-- [ ] [Exercise 04: Even Or Odd (P4/D3)](../class_exercises/04_while_and_break/P4_D3_W08_E04_even_or_odd.py)
+- [X] [Exercise 04: Even Or Odd (P4/D3)](../class_exercises/04_while_and_break/P4_D3_W08_E04_even_or_odd.py)
 - [ ] [Exercise 05: Running Total Over 100 (P5/D3)](../class_exercises/04_while_and_break/P5_D3_W08_E05_running_total_over_100.py)
 - [ ] [Exercise 06: Power With A Loop (P5/D3)](../class_exercises/04_while_and_break/P5_D3_W08_E06_power_with_a_loop.py)
 - [ ] [Exercise 07: List Average Over Five (P5/D4)](../class_exercises/04_while_and_break/P5_D4_W08_E07_list_average_over_five.py)
 - [ ] [Exercise 08: Guessing Game Score (P5/D3)](../class_exercises/04_while_and_break/P5_D3_W08_E08_guessing_game_score.py)
 - [ ] [Exercise 09: Detect Capital Letter (P4/D3)](../class_exercises/04_while_and_break/P4_D3_W08_E09_detect_capital_letter.py)
 - [ ] [Exercise 10: Password Two Uppercase (P5/D3)](../class_exercises/04_while_and_break/P5_D3_W08_E10_password_two_uppercase.py)
-- [ ] [Exercise 11: Decode Message (P5/D4)](../class_exercises/04_while_and_break/P5_D4_W08_E11_decode_message.py)
+- [X] [Exercise 11: Decode Message (P5/D4)](../class_exercises/04_while_and_break/P5_D4_W08_E11_decode_message.py)
 
 ### Week 9
 
@@ -248,6 +248,14 @@ They cover the same skills in tracing, debugging, code writing, and matrix probl
 
 ## 5. Integrated practice and debugging
 
+### Hard exam-style drills
+
+- [ ] [01 Trace Matrix Scope](13_hard_exam_drills/P5_D5_01_trace_matrix_scope.py)
+- [ ] [02 Debug Row Totals](13_hard_exam_drills/P5_D5_02_debug_row_totals.py)
+- [ ] [03 Fill First Position](13_hard_exam_drills/P5_D5_03_fill_first_position.py)
+- [ ] [04 Open Seat Reservations](13_hard_exam_drills/P5_D5_04_open_seat_reservations.py)
+- [ ] Read the [drill instructions and timing](13_hard_exam_drills/README.md).
+
 ### Combined-topic problems
 
 - [ ] [01 Password Gate](06_complex_practice/01_password_gate.py)
@@ -256,6 +264,7 @@ They cover the same skills in tracing, debugging, code writing, and matrix probl
 - [ ] [04 Clean Measurements](06_complex_practice/04_clean_measurements.py)
 - [ ] [05 Unique Pairings](06_complex_practice/05_unique_pairings.py)
 - [ ] [06 Integrated Results](06_complex_practice/06_integrated_results.py)
+- [ ] [P5/D5 Student Exam Dashboard — hardest full-topic challenge](06_complex_practice/P5_D5_07_student_exam_dashboard.py)
 
 ### Find and fix the bug
 
